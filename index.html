@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lakshya Pandey | Software Engineer</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+        nav {
+            background: #111;
+            color: white;
+            padding: 15px;
+            display: flex;
+            justify-content: space-between;
+        }
+        nav a {
+            color: white;
+            margin: 0 10px;
+            text-decoration: none;
+        }
+        header {
+            padding: 60px;
+            text-align: center;
+            background: #f4f4f4;
+        }
+        section {
+            padding: 40px;
+            max-width: 900px;
+            margin: auto;
+        }
+        .project {
+            border: 1px solid #ddd;
+            padding: 15px;
+            margin-bottom: 20px;
+        }
+        form input, form textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+        }
+        button {
+            padding: 10px 20px;
+            background: black;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <div><strong>Lakshya Pandey</strong></div>
+    <div>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<header id="home">
+    <h1>Lakshya Pandey</h1>
+    <p>Software Engineer | AI & Full-Stack Developer</p>
+    <p>Building scalable systems and intelligent AI-driven solutions.</p>
+</header>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I am a Computer Science student at Kent State University with experience in full-stack development, 
+        AI systems, and backend engineering. I have worked on building scalable applications using FastAPI, React, 
+        and PostgreSQL, and deploying them on cloud platforms like AWS.
+    </p>
+    <p>
+        My focus is on building intelligent systems using machine learning and automation to solve real-world problems.
+    </p>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="project">
+        <h3>Alvora AI</h3>
+        <p>
+            AI-powered career guidance platform built using FastAPI, React, and PostgreSQL. 
+            Integrated GPT-4 to analyze resumes and generate personalized learning paths.
+        </p>
+    </div>
+
+    <div class="project">
+        <h3>Sales Outreach AI Agent</h3>
+        <p>
+            Automated outreach system using FastAPI and OpenAI API for lead messaging, scheduling, and analytics.
+        </p>
+    </div>
+
+    <div class="project">
+        <h3>Email Auto-Responder Agent</h3>
+        <p>
+            AI system for HR workflow automation that filters, classifies, and responds to emails automatically.
+        </p>
+    </div>
+
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <p>
+        Python, JavaScript, React, FastAPI, PostgreSQL, AWS, Machine Learning, OpenAI API, Docker, CI/CD
+    </p>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <form onsubmit="return validateForm()">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="email" id="email" placeholder="Your Email" required>
+        <textarea id="message" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+    <p id="formMessage"></p>
+</section>
+
+<script>
+function validateForm() {
+    document.getElementById("formMessage").innerText = "Message sent successfully!";
+    return false;
+}
+</script>
+
+</body>
+</html>
